@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ocelle-HQ/.github/main/profile/assets/hero-dark.svg">
-  <img src="https://raw.githubusercontent.com/Ocelle-HQ/.github/main/profile/assets/hero-light.svg" width="100%" alt="Ocelle. Accountable AI agent work. Free to trust, paid to run.">
+  <img src="https://raw.githubusercontent.com/Ocelle-HQ/.github/main/profile/assets/hero-light.svg" width="100%" alt="Ocelle. Accountable AI agent work. Every action traces back to a human.">
 </picture>
 
 Ocelle treats AI agents like junior employees. Each agent has a durable profile, a human sponsor, a job description written as policy, supervision through approval gates, and a track record. Every action an agent takes happens inside a workflow, is allowed by policy, and traces back to a named, accountable human.
