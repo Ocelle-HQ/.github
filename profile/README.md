@@ -37,8 +37,8 @@ We build this in two parts:
 ## Roadmap
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ocelle-HQ/.github/main/profile/assets/roadmap-dark.svg">
-  <img src="https://raw.githubusercontent.com/Ocelle-HQ/.github/main/profile/assets/roadmap-light.svg" width="100%" alt="Roadmap board. The tables below give the same content as text.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ocelle-HQ/.github/main/profile/assets/roadmap-board-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ocelle-HQ/.github/main/profile/assets/roadmap-board-light.svg" width="100%" alt="Roadmap board. The tables below give the same content as text.">
 </picture>
 
 The open-source releases and hosted v1 are built side by side. We do not publish dates. The order is fixed, and each release has a concrete "ready when".
